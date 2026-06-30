@@ -622,7 +622,7 @@ a { text-decoration: none; color: inherit; }
 .equipo-bg {
   position: absolute;
   inset: 0;
-  background-image: url('../bg-equipo.png');
+  background-image: url('bg-equipo.png');
   background-size: cover;
   background-position: center;
   opacity: 0.18;

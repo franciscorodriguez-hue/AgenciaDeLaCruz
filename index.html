@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>De La Cruz | Agencia de Diseño Multimedial</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- P5.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.3/p5.min.js"></script>
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-de">DE LA</span>
+        <span class="logo-cruz">CRUZ</span>
+        <span class="logo-tag">MULTIMEDIA DESIGN</span>
+      </div>
+      <nav class="main-nav">
+        <a href="#quienes-somos">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== BANNER / HERO ===================== -->
+  <section class="hero" id="hero">
+
+    <!-- Video de fondo -->
+    <div class="hero-video-wrap">
+      <video autoplay muted loop playsinline>
+        <source src="VideoDLC.mp4" type="video/mp4">
+      </video>
+      <div class="hero-video-overlay"></div>
+    </div>
+
+    <!-- Contenido encima del video -->
+    <div class="hero-content">
+      <p class="hero-eyebrow">Agencia de Diseño Multimedial</p>
+      <h1 class="hero-title">Diseño que<br/><em>mueve</em> al mundo</h1>
+      <p class="hero-sub">Creamos identidades visuales, campañas digitales y experiencias multimediales para marcas del mundo del deporte.</p>
+      <a href="#quienes-somos" class="btn-primary">Conocé la agencia</a>
+    </div>
+
+  </section>
+
+  <!-- ===================== QUIÉNES SOMOS ===================== -->
+  <section class="quienes-somos" id="quienes-somos">
+    <div class="container">
+      <div class="qs-text">
+        <p class="section-eyebrow">Quiénes somos</p>
+        <h2>Pasión por el deporte.<br/>Precisión en el diseño.</h2>
+        <p>De La Cruz es una agencia de diseño multimedial con foco en la industria deportiva. Combinamos creatividad, tecnología y narrativa visual para construir marcas que compiten al más alto nivel.</p>
+        <p>Desde la identidad de marca hasta la producción audiovisual, acompañamos a clubes, marcas deportivas y atletas en cada etapa de su comunicación.</p>
+        <ul class="qs-list">
+          <li>Identidad de marca deportiva</li>
+          <li>Diseño de campañas digitales</li>
+          <li>Motion graphics y video</li>
+          <li>Experiencias interactivas</li>
+        </ul>
+      </div>
+      <div class="qs-canvas-wrap" id="qsCanvasWrap">
+        <!-- Canvas 2D P5.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BLOQUE 3D (OBLIGATORIO) ===================== -->
+  <section class="bloque-3d" id="experiencia">
+    <div class="b3d-header">
+      <p class="section-eyebrow light">Experiencia visual</p>
+      <h2>Nuestro universo en <em>3D</em></h2>
+      <p class="b3d-sub">Interactuá con la escena. Mové el mouse para explorar.</p>
+    </div>
+    <div class="canvas3d-wrap" id="canvas3dWrap">
+      <!-- Canvas 3D P5.js WEBGL -->
+    </div>
+  </section>
+
+  <!-- ===================== SERVICIOS (columnas expandibles) ===================== -->
+  <section class="servicios" id="servicios">
+    <div class="container servicios-titulo">
+      <p class="section-eyebrow">Lo que hacemos</p>
+      <h2>Servicios</h2>
+    </div>
+
+    <div class="servicios-cols">
+
+      <div class="col-servicio scroll-reveal">
+        <div class="col-bg" style="background-image: url('bg-branding.png');"></div>
+        <div class="col-icon"><img src="landingimgicon-branding.png" alt="Branding Deportivo"></div>
+        <div class="col-titulo-wrap">
+          <h3 class="col-titulo">Branding Deportivo</h3>
+        </div>
+        <p class="col-desc">Creamos identidades visuales únicas para clubes, ligas y atletas que quieren destacar.</p>
+      </div>
+
+      <div class="col-servicio scroll-reveal">
+        <div class="col-bg" style="background-image: url('bg-audiovisual.png');"></div>
+        <div class="col-icon"><img src="landingimgicon-audiovisual.png" alt="Producción Audiovisual"></div>
+        <div class="col-titulo-wrap">
+          <h3 class="col-titulo">Producción Audiovisual</h3>
+        </div>
+        <p class="col-desc">Videos, reels, motion graphics y contenido dinámico para redes y transmisiones en vivo.</p>
+      </div>
+
+      <div class="col-servicio scroll-reveal">
+        <div class="col-bg" style="background-image: url('bg-digital.png');"></div>
+        <div class="col-icon"><img src="landingimgicon-digital.png" alt="Diseño Digital"></div>
+        <div class="col-titulo-wrap">
+          <h3 class="col-titulo">Diseño Digital</h3>
+        </div>
+        <p class="col-desc">Sitios web, apps y experiencias interactivas pensadas para el mundo del deporte.</p>
+      </div>
+
+      <div class="col-servicio scroll-reveal">
+        <div class="col-bg" style="background-image: url('bg-campanas.png');"></div>
+        <div class="col-icon"><img src="landingimgicon-campanas.png" alt="Campañas Integrales"></div>
+        <div class="col-titulo-wrap">
+          <h3 class="col-titulo">Campañas Integrales</h3>
+        </div>
+        <p class="col-desc">Estrategia y creatividad unificadas para lanzamientos, eventos y temporadas deportivas.</p>
+      </div>
+
+      <div class="col-servicio scroll-reveal">
+        <div class="col-bg" style="background-image: url('bg-ilustracion.png');"></div>
+        <div class="col-icon"><img src="landingimgicon-ilustracion.png" alt="Ilustración &amp; Arte"></div>
+        <div class="col-titulo-wrap">
+          <h3 class="col-titulo">Ilustración &amp; Arte</h3>
+        </div>
+        <p class="col-desc">Ilustraciones originales, pósters y gráficas con el lenguaje visual del deporte.</p>
+      </div>
+
+      <div class="col-servicio scroll-reveal">
+        <div class="col-bg" style="background-image: url('bg-social.png');"></div>
+        <div class="col-icon"><img src="landingimgicon-social.png" alt="Social Media"></div>
+        <div class="col-titulo-wrap">
+          <h3 class="col-titulo">Social Media</h3>
+        </div>
+        <p class="col-desc">Gestión de contenidos visuales para redes sociales con coherencia de marca y alto impacto.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== EQUIPO (drag & drop) ===================== -->
+  <section class="equipo" id="equipo">
+    <div class="equipo-bg"></div>
+    <div class="container">
+      <p class="section-eyebrow">El equipo</p>
+      <h2>Nuestros integrantes</h2>
+      <div class="equipo-grid" id="equipoGrid">
+
+        <div class="tarjeta-equipo" draggable="true">
+          <div class="tarjeta-foto">
+            <div class="foto-placeholder">
+              <span>FRL</span>
+            </div>
+          </div>
+          <div class="tarjeta-info">
+            <h3>Francisco Rodriguez Lucero</h3>
+            <p class="rol">Director Creativo & Desarrollador Web</p>
+            <p class="bio">Diseñador multimedial con pasión por el deporte y la tecnología. Especializado en experiencias digitales interactivas y branding deportivo.</p>
+            <div class="tarjeta-tags">
+              <span>Diseño Web</span>
+              <span>P5.js</span>
+              <span>Branding</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACTO ===================== -->
+  <section class="contacto" id="contacto">
+    <div class="container contacto-inner">
+      <div class="contacto-text">
+        <p class="section-eyebrow light">Hablemos</p>
+        <h2>¿Tenés un proyecto<br/>deportivo en mente?</h2>
+        <p>Estamos listos para crear algo que marque la diferencia. Contanos tu idea y la hacemos realidad.</p>
+      </div>
+      <div class="contacto-cta">
+        <a href="mailto:hola@delacruz.com.ar" class="btn-primary large">Escribinos</a>
+        <p class="contacto-mail">hola@delacruz.com.ar</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-de">DE LA</span>
+        <span class="logo-cruz">CRUZ</span>
+      </div>
+      <div class="footer-datos">
+        <p><strong>Carrera:</strong> Diseño Multimedial</p>
+        <p><strong>Materia:</strong> Diseño y Programación Web I</p>
+        <p><strong>Turno:</strong> Noche &nbsp;|&nbsp; <strong>Comisión:</strong> DMN3CV</p>
+        <p><strong>Docente:</strong> Omar Toyos</p>
+        <p><strong>Integrante:</strong> Rodriguez Lucero, Francisco</p>
+        <p><strong>Instancia:</strong> Segundo Parcial Domiciliario</p>
+        <p><strong>Fecha:</strong> Junio 2026</p>
+      </div>
+      <div class="footer-copy">
+        <p>© 2026 De La Cruz Multimedia Design</p>
+        <p>Primera Escuela de Arte Digital — Da Vinci</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script src="js/sketch2d.js"></script>
+  <script src="js/sketch3d.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
